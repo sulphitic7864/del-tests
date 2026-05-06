@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer utilities {
+  .rotate-y-0 {
+    transform: rotateY(0deg);
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0%;
+  margin: 0%;
+}
+
+.nunito {
+  font-family: "Nunito Sans", sans-serif;
+}
+.fustat {
+  font-family: "Fustat", sans-serif;
+}
+@layer base {
+  body {
+    font-family: "Nunito Sans", sans-serif;
+    background-color: #BFD8F4;
+    overflow-x: hidden !important;
+  }
+}
+.react-select__menu-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.react-select__menu-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.react-select__menu-list::-webkit-scrollbar-thumb {
+  background-color: #003343; 
+  border-radius: 10px;
+}
+
+.react-select__menu-list {
+  scrollbar-width: thin;
+  scrollbar-color: #003343 #f1f1f1;
+}
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px white inset !important;
+  box-shadow: 0 0 0 1000px white inset !important;
+  -webkit-text-fill-color: #000 !important;
+  caret-color: #000;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+

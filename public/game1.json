@@ -1,0 +1,284 @@
+ {
+    "part1": [
+      {
+        "img": "img1",
+        "emotion": "Match Emotions",
+        "question": "Which emotion(s) do you perceive in this image?",
+        "options": ["Sadness", "Uncertainty", "Contemplation", "Neutral"],
+        "answer": "Contemplation"
+      },
+      {
+        "img": "img2",
+        "emotion": "Match Emotions",
+        "question": "What emotion(s) do you associate with this landscape?",
+        "options": ["Peacefulness", "Joy", "Tranquility", "Contentment"],
+        "answer": "Tranquility"
+      },
+      {
+        "img": "img3",
+        "emotion": "Match Emotions",
+        "question": "Which emotion(s) does this design evoke for you?",
+        "options": ["Excitement", "Confusion", "Intrigue", "Awe"],
+        "answer": "Intrigue"
+      },
+      {
+        "img": "img4",
+        "emotion": "Match Emotions",
+        "question": "What emotion(s) do you perceive in this image?",
+        "options": ["Happiness", "Affection", "Joyfulness", "Warmth"],
+        "answer": "Warmth"
+      },
+      {
+        "img": "img5",
+        "emotion": "Match Emotions",
+        "question": "Which emotion(s) do you associate with this landscape?",
+        "options": ["Fear", "Anxiety", "Tension", "Foreboding"],
+        "answer": "Foreboding"
+      },
+      {
+        "img": "img6",
+        "emotion": "Match Emotions",
+        "question": "Which emotion(s) does this design evoke for you?",
+        "options": ["Orderliness", "Precision", "Minimalism", "Rationality"],
+        "answer": "Precision"
+      },
+      {
+        "img": "img7",
+        "emotion": "Match Emotions",
+        "question": "What emotion(s) do you perceive in this image?",
+        "options": ["Joy", "Friendship", "Elation", "Togetherness"],
+        "answer": "Togetherness"
+      },
+      {
+        "img": "img8",
+        "emotion": "Match Emotions",
+        "question": "Which emotion(s) do you associate with this landscape?",
+        "options": ["Vitality", "Beauty", "Happiness", "Growth"],
+        "answer": "Growth"
+      },
+      {
+        "img": "img9",
+        "emotion": "Match Emotions",
+        "question": "What emotion(s) does this design evoke for you?",
+        "options": ["Harmony", "Focus", "Serenity", "Complexity"],
+        "answer": "Serenity"
+      },
+      {
+        "img": "img10",
+        "emotion": "Match Emotions",
+        "question": "Which emotion(s) do you perceive in this image?",
+        "options": [
+          "Thoughtfulness",
+          "Reflection",
+          "Contemplation",
+          "Solitude"
+        ],
+        "answer": "Solitude"
+      }
+    ],
+    "part2": [
+      {
+        "question": "Which sensation(s) do you associate with the emotion of joy?",
+        "emotion": "Joy",
+        "options": [
+          "Warm colors (e.g., yellow, orange)",
+          "Bright light",
+          "Warm temperature"
+        ],
+        "answer": "Bright light"
+      },
+      {
+        "question": "What temperature do you associate with contentment/satisfaction?",
+        "emotion": "Joy",
+        "options": ["Hot", "Warm", "Cool", "Cold"],
+        "answer": "Warm"
+      },
+      {
+        "question": "Which sensation(s) do you connect with the emotion of sadness?",
+        "emotion": "Sadness",
+        "options": [
+          "Cool colors (e.g., blue, purple)",
+          "Dim light",
+          "Cold temperature"
+        ],
+        "answer": "Cold temperature"
+      },
+      {
+        "question": "Which sensation(s) are most related to the emotion of anger?",
+        "emotion": "Anger",
+        "options": [
+          "Intense or vibrant colors (e.g., red, fiery tones)",
+          "Harsh or glaring light",
+          "Hot temperature"
+        ],
+        "answer": "Hot temperature"
+      },
+      {
+        "question": "What temperature do you associate with anger?",
+        "emotion": "Anger",
+        "options": ["Hot", "Warm", "Cool", "Cold"],
+        "answer": "Hot"
+      },
+      {
+        "question": "Which sensation(s) do you link with the emotion of serenity/tranquility?",
+        "emotion": "Serenity",
+        "options": [
+          "Soft or pastel colors (e.g., light blue, soft green)",
+          "Soft or diffused light",
+          "Neutral or comfortably cool temperature"
+        ],
+        "answer": "Soft or diffused light"
+      },
+      {
+        "question": "Which type of light do you associate with calmness?",
+        "emotion": "Serenity",
+        "options": [
+          "Bright sunlight",
+          "Soft, warm light",
+          "Flickering light",
+          "No light (darkness)"
+        ],
+        "answer": "Soft, warm light"
+      },
+      {
+        "question": "What temperature do you associate with relaxation?",
+        "emotion": "Serenity",
+        "options": ["Hot", "Warm", "Cool", "Cold"],
+        "answer": "Cool"
+      },
+      {
+        "question": "Which sensation(s) do you associate with the emotion of fear?",
+        "emotion": "Fear",
+        "options": [
+          "Dark colors (e.g., black, deep purple)",
+          "Flickering or erratic light",
+          "Chilly or shivering temperature"
+        ],
+        "answer": "Chilly or shivering temperature"
+      },
+      {
+        "question": "Which sensation(s) are most related to the emotion of excitement?",
+        "emotion": "Excitement",
+        "options": [
+          "Vibrant and lively colors (e.g., neon shades)",
+          "Dynamic or changing light",
+          "Neutral or slightly warm temperature"
+        ],
+        "answer": "Dynamic or changing light"
+      }
+    ],
+    "part3": [
+      {
+        "scenario": "John has been preparing for a crucial exam for months. He has studied diligently and feels confident about his preparation. However, as he enters the examination hall, he starts feeling anxious and restless.",
+        "question": "What is the most likely cause of John's anxiety?",
+        "options": [
+          "Fear of failing the exam",
+          "Overwhelming pressure from family",
+          "Cognitive dissonance",
+          "Stress due to the exam environment"
+        ],
+        "answer": "Fear of failing the exam"
+      },
+      {
+        "scenario": "Sophie is attending a party with her friends. She has been looking forward to this event for weeks. Upon arriving, she feels an immense sense of joy and excitement.",
+        "question": "What is the most probable cause of Sophie's joy?",
+        "options": [
+          "Anticipation and positive expectations",
+          "Peer pressure to enjoy the party",
+          "Social anxiety",
+          "Overstimulation from the environment"
+        ],
+        "answer": "Anticipation and positive expectations"
+      },
+      {
+        "scenario": "Mark had been hoping for a promotion at work for a long time. When he receives the news that he has been promoted, he experiences a mix of happiness and relief.",
+        "question": "What is the likely cause of Mark's emotions?",
+        "options": [
+          "Sense of achievement and success",
+          "Fear of increased responsibilities",
+          "Imposter syndrome",
+          "Stress from the anticipation of the announcement"
+        ],
+        "answer": "Sense of achievement and success"
+      },
+      {
+        "scenario": "Emma's pet cat, which she has had for years, passes away unexpectedly. She feels an overwhelming sense of grief and sadness.",
+        "question": "What is the probable cause of Emma's sadness?",
+        "options": [
+          "Attachment and loss of a loved one",
+          "Regret for not spending enough time with the pet",
+          "Loneliness",
+          "Fear of losing other loved ones"
+        ],
+        "answer": "Attachment and loss of a loved one"
+      },
+      {
+        "scenario": "Chris is about to deliver a speech in front of a large audience. He feels a rush of nervousness and apprehension.",
+        "question": "What is the most likely cause of Chris's nervousness?",
+        "options": [
+          "Fear of public speaking",
+          "Lack of preparation",
+          "Social phobia",
+          "Feeling unprepared in front of the audience"
+        ],
+        "answer": "Fear of public speaking"
+      }
+    ],
+    "part4": [
+      {
+        "scenario": "You had an argument with a close friend, and both of you are upset. The disagreement revolves around differing opinions about a sensitive topic.",
+        "question": "Which emotional strategy would be most effective in this situation?",
+        "options": [
+          "Empathy and active listening to understand your friend's perspective",
+          "Taking a break and avoiding the situation temporarily",
+          "Ignoring emotions and focusing solely on logical reasoning",
+          "Assertiveness to make your viewpoint clear without considering your friend's emotions"
+        ],
+        "answer": "Empathy and active listening to understand your friend's perspective"
+      },
+      {
+        "scenario": "You have been feeling overwhelmed and stressed due to a heavy workload. You find it challenging to manage your emotions and stay focused.",
+        "question": "Which emotional strategy would likely help you in managing yourself in this situation?",
+        "options": [
+          "Practicing mindfulness and relaxation techniques to reduce stress",
+          "Completely suppressing emotions to maintain productivity",
+          "Distracting yourself from emotions by engaging in more work",
+          "Seeking emotional support from a trusted colleague or friend"
+        ],
+        "answer": "Practicing mindfulness and relaxation techniques to reduce stress"
+      },
+      {
+        "scenario": "During a team meeting, a colleague makes a hurtful comment about your ideas, causing you to feel offended and upset.",
+        "question": "Which emotional strategy could be most beneficial in handling this situation?",
+        "options": [
+          "Expressing your feelings assertively and seeking clarification about the comment",
+          "Bottling up emotions to prevent conflict during the meeting",
+          "Dismissing your emotions and solely focusing on the meeting agenda",
+          "Retaliating with a hurtful comment to defend your ideas and feelings"
+        ],
+        "answer": "Expressing your feelings assertively and seeking clarification about the comment"
+      },
+      {
+        "scenario": "You are in a leadership position and need to address a mistake made by a team member publicly. The error has affected the team's performance negatively.",
+        "question": "Which emotional strategy would be most appropriate in this scenario?",
+        "options": [
+          "Providing constructive feedback in a private setting to avoid embarrassment",
+          "Publicly criticizing the team member to ensure others are careful",
+          "Avoiding emotions and addressing the mistake solely based on facts and data",
+          "Disregarding the mistake and focusing on positive aspects to maintain team morale"
+        ],
+        "answer": "Providing constructive feedback in a private setting to avoid embarrassment"
+      },
+      {
+        "scenario": "You receive constructive criticism from a mentor about areas needing improvement in your work. This feedback challenges your confidence and self-esteem.",
+        "question": "Which emotional strategy would be most helpful for managing yourself after receiving this feedback?",
+        "options": [
+          "Reflecting on the feedback and seeking guidance on how to improve",
+          "Rejecting the feedback to protect your self-esteem",
+          "Dismissing emotions and solely focusing on improving the mentioned areas",
+          "Becoming defensive and arguing against the feedback received"
+        ],
+        "answer": "Reflecting on the feedback and seeking guidance on how to improve"
+      }
+    ]
+  }

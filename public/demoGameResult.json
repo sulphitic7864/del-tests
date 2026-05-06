@@ -1,0 +1,63 @@
+{
+    "userId":"66fad38d9b2976519b9fed49",
+    "game1":{
+        "score":{
+            "part1": "string",
+            "part1Result":"Poor",
+            "part1Verdict":"string",
+
+            "part2": "string",
+            "part2Result":"Excellent",
+            "part2Verdict":"string",
+
+            "part3": "string",
+            "part3Result":"Good",
+            "part3Verdict":"string",
+
+            "part4": "string",
+            "part4Result":"Poor",
+            "part4Verdict":"string"
+        }
+    },
+    "game2":{
+        "accuracyDecrease": 10,
+        "part1Accuracy": 30,
+        "part2Accuracy": 50,
+        "score":{
+            "part1": 2,
+            "part2": 3
+        },
+        "stressManagementResult":"String",
+        "timeTakenPart1":10,
+        "timeTakenPart2":10,
+        "totalTime":10
+    },
+    "game3":{
+        "earnings": 10,
+        "resultType":"String"
+    },
+    "game4":{
+        "subscaleAverages":{        
+            "actingWithAwareness": "3.33",
+            "describing": "2.33",
+            "nonjudging": "5.00",
+            "nonreactivity": "1.00",
+            "observing": "1.00"
+        },
+        "subscaleScores":{        
+            "actingWithAwareness": 3,
+            "describing": 3,
+            "nonjudging": 3,
+            "nonreactivity": 3,
+            "observing": 3
+        },
+        "totalSubScaleScore": 10,
+        "totalSubscaleAverage":"3.33"
+    },
+    "game5":{
+        "clicks": 39,
+        "interpretation": "String",
+        "time": 35,
+        "totalPoints": 8
+    }
+}
